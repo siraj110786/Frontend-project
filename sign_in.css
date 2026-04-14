@@ -1,0 +1,60 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+}
+
+
+.signin-form fieldset {
+    border: none;
+    padding: 0;
+}
+
+.signin-form legend {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(74, 69, 69);
+    margin-bottom: 15px;
+}
+
+
+.signin-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+
+.signin-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(64, 64, 171);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.signin-form button:hover {
+    background-color: rgb(66, 66, 181);
+}
